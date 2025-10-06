@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.container{
+    max-width: 1440px;
+    padding: 0px;
+}
+
+
+  
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+  }
+  
+  ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+  }
+  
+  a {
+    text-decoration: none;
+    font-family: Mulish;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22.59px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: #3e3551;
+    transition: 0.5s;
+  }
+  
+  a:hover {
+    color: red;
+    border-bottom: 2px solid blue;
+    background-color: antiquewhite;
+  }
+  
+  .section-one {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    margin-top: 50px;
+  }
+  
+  .section-one-left {
+    height: 300px;
+    width: 440px;
+  }
+  .section-one-right {
+    height: 460px;
+    width: 609px;
+  }
+  
+  h1 {
+    font-family: Mulish;
+    font-size: 45px;
+    font-weight: 700;
+    line-height: 56px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+  }
+  .section-one-left p {
+    font-family: Mulish;
+    font-size: 19px;
+    font-weight: 300;
+    line-height: 32px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+  }
+  
+  .section-two {
+    text-align: center;
+    padding-top: 50px;
+  }
+  
+  .card {
+    width: 380px;
+    height: 380px;
+    background: rgba(231, 231, 231, 1);
+    border-radius: 20px;
+    padding: 30px 41px;
+    text-align: left;
+  }
+  .card:hover{
+    background: rgba(90, 152, 242, 1);
+    color: white;
+  }
+  
+  .cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .section-two h2 {
+    font-family: Mulish;
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 56px;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+  }
+
+
+
+
+
+
+
